@@ -1,0 +1,9 @@
+.mainDiv{
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    overflow-y: auto;
+}
+
+.mainDiv::-webkit-scrollbar{
+    display: none;
+}
